@@ -1,0 +1,5 @@
+{
+  "name": "FuelSight - Station Owner Edition",
+  "description": "A fuel purchasing intelligence dashboard for independent gas station owners, featuring local price forecasting and smart buy recommendations.",
+  "requestFramePermissions": []
+}
